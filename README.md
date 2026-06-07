@@ -120,13 +120,3 @@ Cancellations set `status = 'cancelled'` instead of deleting rows, preserving au
 ├── run.py
 └── README.md
 ```
-
-## Repository Naming (Submission)
-
-Rename your GitHub repo to:
-
-```
-B0626 - [Your Name] - Innovaxel - [Role]
-```
-
-Replace `[Your Name]` and `[Role]` before submitting.
